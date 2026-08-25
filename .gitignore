@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.pnpm-store/
+.DS_Store
+*.tsbuildinfo
+
+# Local environment and tool output
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+.vite/
+design-qa.md
